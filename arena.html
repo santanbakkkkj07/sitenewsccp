@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Faça um tour completo pela Neo Química Arena, o templo do Sport Club Corinthians Paulista. Veja o estádio por dentro, conheça a localização e planeje sua visita.">
+  <title>Tour pela Arena — Sport Club Corinthians Paulista</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="arena.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="shortcut icon" href="https://cdn.meutimao.com.br/_upload/forumtopico/2024/08/27/87c4a43331f6d5246008b25f48f8f566.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="top">
+  <div class="container header-container">
+    <a href="index.html" class="logo-link" aria-label="Sport Club Corinthians Paulista — Início">
+      <img src="https://hubfiel.com.br/wp-content/uploads/2025/02/logo-corinthians-180x180.png" alt="Escudo do Corinthians" class="logo">
+      <div class="logo-text">
+        <span class="nome">Corinthians</span>
+        <span class="fundacao">Fundado em 1910</span>
+      </div>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navbar" id="main-nav" role="navigation" aria-label="Navegação principal">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="elenco.html">Elenco</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="arena.html" class="active">Arena</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+
+<!-- ===================== HERO DA ARENA ===================== -->
+<section class="arena-hero" aria-label="Neo Química Arena">
+  <div class="arena-hero-bg"></div>
+  <div class="arena-hero-overlay"></div>
+  <div class="arena-hero-grid-lines" aria-hidden="true"></div>
+
+  <div class="container arena-hero-content">
+    <nav class="arena-breadcrumb" aria-label="Caminho da página">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
+      <span aria-current="page">Tour pela Arena</span>
+    </nav>
+
+    <div class="arena-hero-badge" aria-hidden="true">
+      <span class="arena-badge-dot"></span>
+      <span>Neo Química Arena — Itaquera, SP</span>
+    </div>
+
+    <h1 class="arena-hero-title">
+      O Templo<br>
+      <span class="arena-hero-title-red">da Fiel</span>
+    </h1>
+
+    <p class="arena-hero-desc">
+      47.605 lugares. Uma arena que respira preto e branco. Explore cada canto do estádio mais emblemático do futebol brasileiro.
+    </p>
+
+    <div class="arena-hero-stats" aria-label="Dados da arena">
+      <div class="arena-stat">
+        <span class="arena-stat-num">47.605</span>
+        <span class="arena-stat-label">Capacidade</span>
+      </div>
+      <div class="arena-stat-divider" aria-hidden="true"></div>
+      <div class="arena-stat">
+        <span class="arena-stat-num">2014</span>
+        <span class="arena-stat-label">Inauguração</span>
+      </div>
+      <div class="arena-stat-divider" aria-hidden="true"></div>
+      <div class="arena-stat">
+        <span class="arena-stat-num">65.000 m²</span>
+        <span class="arena-stat-label">Área total</span>
+      </div>
+      <div class="arena-stat-divider" aria-hidden="true"></div>
+      <div class="arena-stat">
+        <span class="arena-stat-num">R$ 1,1 bi</span>
+        <span class="arena-stat-label">Investimento</span>
+      </div>
+    </div>
+
+    <a href="https://youtu.be/7r5__-EBuOw?si=hL09kPEPBN8I9mJO" class="arena-cta-play" aria-label="Assistir ao tour em vídeo">
+      <span class="arena-play-circle" aria-hidden="true">
+        <i class="fas fa-play"></i>
+      </span>
+      <span class="arena-cta-text">
+        <strong>Assistir ao tour</strong>
+        <small>Vídeo completo · 18:34 minutos</small>
+      </span>
+    </a>
+  </div>
+
+  <div class="arena-scroll-hint" aria-hidden="true">
+    <div class="arena-scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===================== SEÇÃO VÍDEO TOUR ===================== -->
+<section class="arena-video-section" id="video-tour" aria-labelledby="titulo-video">
+  <div class="container">
+
+    <div class="arena-section-intro">
+      <p class="arena-section-label">
+        <span class="arena-label-line" aria-hidden="true"></span>
+        Tour Virtual
+      </p>
+      <h2 class="arena-section-title" id="titulo-video">
+        Explore cada<br>detalhe da Arena
+      </h2>
+      <p class="arena-section-desc">
+        Do vestiário dos jogadores às arquibancadas da Fiel, conheça por dentro o estádio que já recebeu Copa do Mundo, Olimpíada e os maiores clássicos do futebol paulista.
+      </p>
+    </div>
+
+    <!-- Player de vídeo -->
+    <div class="arena-video-wrapper">
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/7r5__-EBuOw?si=1ItVhjLTLf5q5t6_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <!-- Destaques do tour -->
+    <div class="arena-tour-highlights" aria-label="O que você vai ver no tour">
+      <div class="arena-highlight-item">
+        <div class="arena-highlight-icon" aria-hidden="true"><i class="fas fa-door-open"></i></div>
+        <div>
+          <h3 class="arena-highlight-title">Vestiários</h3>
+          <p class="arena-highlight-desc">O mesmo espaço onde os heróis se preparam para entrar em campo.</p>
+        </div>
+      </div>
+      <div class="arena-highlight-item">
+        <div class="arena-highlight-icon" aria-hidden="true"><i class="fas fa-trophy"></i></div>
+        <div>
+          <h3 class="arena-highlight-title">Sala de Troféus</h3>
+          <p class="arena-highlight-desc">Décadas de glória expostas em um único espaço memorável.</p>
+        </div>
+      </div>
+      <div class="arena-highlight-item">
+        <div class="arena-highlight-icon" aria-hidden="true"><i class="fas fa-couch"></i></div>
+        <div>
+          <h3 class="arena-highlight-title">Camarotes VIP</h3>
+          <p class="arena-highlight-desc">A experiência mais exclusiva para assistir ao Timão em ação.</p>
+        </div>
+      </div>
+      <div class="arena-highlight-item">
+        <div class="arena-highlight-icon" aria-hidden="true"><i class="fas fa-futbol"></i></div>
+        <div>
+          <h3 class="arena-highlight-title">Beira do Gramado</h3>
+          <p class="arena-highlight-desc">Sinta a emoção de estar a metros do campo dos sonhos.</p>
+        </div>
+      </div>
+      <div class="arena-highlight-item">
+        <div class="arena-highlight-icon" aria-hidden="true"><i class="fas fa-microphone"></i></div>
+        <div>
+          <h3 class="arena-highlight-title">Zona de Imprensa</h3>
+          <p class="arena-highlight-desc">Onde os jogadores falam com o mundo após cada partida.</p>
+        </div>
+      </div>
+      <div class="arena-highlight-item">
+        <div class="arena-highlight-icon" aria-hidden="true"><i class="fas fa-store"></i></div>
+        <div>
+          <h3 class="arena-highlight-title">Loja Oficial</h3>
+          <p class="arena-highlight-desc">A maior loja do clube, com tudo que a Fiel precisa usar.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== GALERIA DE FOTOS ===================== -->
+<section class="arena-galeria-section" aria-labelledby="titulo-galeria">
+  <div class="container">
+    <div class="arena-section-intro arena-section-intro--center">
+      <p class="arena-section-label"><span class="arena-label-line" aria-hidden="true"></span>Galeria</p>
+      <h2 class="arena-section-title" id="titulo-galeria">A Arena em imagens</h2>
+    </div>
+
+    <div class="arena-galeria-grid" role="list" aria-label="Galeria de fotos da Neo Química Arena">
+
+      <div class="arena-galeria-item arena-galeria-item--grande" role="listitem">
+        <img src="https://s2-ge.glbimg.com/2a1vvboTVaqKSSaOykz9AX3awZo=/0x0:1600x1152/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/O/K/oRtJPpQxqFwm0huIiNAA/gccg9sjxuaa-djk.jfif"
+             alt="Vista geral da Neo Química Arena lotada" loading="lazy" class="arena-galeria-img">
+        <div class="arena-galeria-overlay">
+          <span>Beira do Gramado</span>
+        </div>
+      </div>
+
+      <div class="arena-galeria-item" role="listitem">
+        <img src="https://static.corinthians.com.br/uploads/1570112333c28e5b0c9841b5ef396f9f519bf6c217.jpg"
+             alt="Jogadores comemorando na arena" loading="lazy" class="arena-galeria-img">
+        <div class="arena-galeria-overlay">
+          <span>Interior da Casa do Timão</span>
+        </div>
+      </div>
+
+      <div class="arena-galeria-item" role="listitem">
+        <img src="https://static.corinthians.com.br/img/arena/tour/7-large.jpg"
+             alt="Jogador em campo na arena" loading="lazy" class="arena-galeria-img">
+        <div class="arena-galeria-overlay">
+          <span>Vestiário</span>
+        </div>
+      </div>
+
+      <div class="arena-galeria-item" role="listitem">
+        <img src="https://contenti1.espn.com.br/image/wide/622_d72f4bc8-d068-3599-8727-4b520b28584e.JPG"
+             alt="Comemoração de gol na arena" loading="lazy" class="arena-galeria-img">
+        <div class="arena-galeria-overlay">
+          <span>Zona de Imprensa</span>
+        </div>
+      </div>
+
+      <div class="arena-galeria-item" role="listitem">
+        <img src="https://pbs.twimg.com/media/FeZPJ7MVEAAbL0c.jpg"
+             alt="Atacante em ação na arena" loading="lazy" class="arena-galeria-img">
+        <div class="arena-galeria-overlay">
+          <span>Loja Oficial</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INFORMAÇÕES + MAPA ===================== -->
+<section class="arena-info-section" id="como-chegar" aria-labelledby="titulo-info">
+  <div class="container">
+
+    <div class="arena-info-layout">
+
+      <!-- Coluna de informações -->
+      <div class="arena-info-col">
+        <p class="arena-section-label">
+          <span class="arena-label-line" aria-hidden="true"></span>
+          Visite a Arena
+        </p>
+        <h2 class="arena-section-title" id="titulo-info">
+          Como chegar<br>e visitar
+        </h2>
+        <p class="arena-section-desc">
+          A Neo Química Arena fica em Itaquera, zona leste de São Paulo, com fácil acesso pelo metrô. Venha conhecer o templo da Fiel.
+        </p>
+
+        <div class="arena-info-cards">
+          <div class="arena-info-card">
+            <div class="arena-info-card-icon" aria-hidden="true">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="arena-info-card-body">
+              <h3>Endereço</h3>
+              <p>Avenida Miguel Ignácio Curi, 111<br>Itaquera — São Paulo, SP<br>CEP: 08295-005</p>
+            </div>
+          </div>
+
+          <div class="arena-info-card">
+            <div class="arena-info-card-icon" aria-hidden="true">
+              <i class="fas fa-subway"></i>
+            </div>
+            <div class="arena-info-card-body">
+              <h3>Metrô</h3>
+              <p>Linha 3 — Vermelha<br>Estação Corinthians-Itaquera<br><em>Saída direto para a Arena</em></p>
+            </div>
+          </div>
+
+          <div class="arena-info-card">
+            <div class="arena-info-card-icon" aria-hidden="true">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="arena-info-card-body">
+              <h3>Tour guiado</h3>
+              <p>Terça a domingo: 10h às 17h<br>Ingressos a partir de R$ 45<br><em>Agendamento pelo site oficial</em></p>
+            </div>
+          </div>
+
+          <div class="arena-info-card">
+            <div class="arena-info-card-icon" aria-hidden="true">
+              <i class="fas fa-car"></i>
+            </div>
+            <div class="arena-info-card-body">
+              <h3>De carro</h3>
+              <p>Acesso pela Rod. Presidente Dutra<br>Estacionamento no local<br><em>Capacidade para 3.000 veículos</em></p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://www.tourcasadopovo.com.br/?gad_source=1&gad_campaignid=23809547260&gbraid=0AAAAAol8HgjZ2jtHGabEU3FazaBVf3XSd&gclid=CjwKCAjwt7XQBhBkEiwAtStppwMhUCxdAOBVtqTcWUEnm4uJPrqg0LpWTDP2RIIENKrDg4VVXccSEBoCj0EQAvD_BwE" target="_blank" rel="noopener noreferrer" class="arena-btn-ingresso">
+          <i class="fas fa-ticket-alt" aria-hidden="true"></i>
+          Comprar ingresso para o tour
+        </a>
+      </div>
+
+      <!-- Coluna do mapa -->
+      <div class="arena-map-col">
+        <div class="arena-map-wrapper" aria-label="Mapa de localização da Neo Química Arena">
+          <div class="arena-map-header" aria-hidden="true">
+            <div class="arena-map-pin-anim">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+              <span class="arena-map-name">Neo Química Arena</span>
+              <span class="arena-map-address">Av. Miguel Ignácio Curi, 111 — Itaquera, SP</span>
+            </div>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Neo+Química+Arena,+São+Paulo" target="_blank" rel="noopener noreferrer" class="arena-map-directions" aria-label="Abrir rota no Google Maps">
+              <i class="fas fa-diamond-turn-right"></i>
+              <span>Como chegar</span>
+            </a>
+          </div>
+          <div class="arena-map-frame-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.5!2d-46.5351!3d-23.5456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f5f1a7c8e3b%3A0x6b7b0fcf1b8d2b3a!2sNeo%20Qu%C3%ADmica%20Arena!5e0!3m2!1spt-BR!2sbr!4v1716000000000!5m2!1spt-BR!2sbr"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização da Neo Química Arena no Google Maps"
+              aria-label="Mapa interativo — Neo Química Arena, Itaquera, São Paulo">
+            </iframe>
+          </div>
+          <div class="arena-map-footer" aria-hidden="true">
+            <span><i class="fas fa-subway"></i> Metrô Corinthians-Itaquera (Linha 3 — Vermelha)</span>
+            <a href="https://www.google.com/maps/place/Neo+Química+Arena" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-arrow-up-right-from-square"></i> Ver no Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AGENDAMENTO DE TOUR ===================== -->
+<section class="arena-agendamento-section" id="agendar-tour" aria-labelledby="titulo-agendamento">
+  <div class="container">
+
+    <div class="agend-layout">
+
+      <!-- Coluna esquerda: info -->
+      <div class="agend-info-col">
+        <p class="arena-section-label">
+          <span class="arena-label-line" aria-hidden="true"></span>
+          Reserva Online
+        </p>
+        <h2 class="arena-section-title" id="titulo-agendamento">
+          Agende seu<br>
+          <span class="agend-title-red">Tour</span>
+        </h2>
+        <p class="arena-section-desc">
+          Preencha o formulário e nossa equipe confirmará sua visita em até 24 horas. Grupos acima de 10 pessoas têm desconto especial.
+        </p>
+
+        <ul class="agend-beneficios" aria-label="Benefícios do tour">
+          <li class="agend-beneficio">
+            <span class="agend-beneficio-icon" aria-hidden="true"><i class="fas fa-check"></i></span>
+            <span>Confirmação por e-mail em até 24h</span>
+          </li>
+          <li class="agend-beneficio">
+            <span class="agend-beneficio-icon" aria-hidden="true"><i class="fas fa-check"></i></span>
+            <span>Cancelamento gratuito até 48h antes</span>
+          </li>
+          <li class="agend-beneficio">
+            <span class="agend-beneficio-icon" aria-hidden="true"><i class="fas fa-check"></i></span>
+            <span>Guia especializado incluído</span>
+          </li>
+          <li class="agend-beneficio">
+            <span class="agend-beneficio-icon" aria-hidden="true"><i class="fas fa-check"></i></span>
+            <span>Grupos acima de 10 — 20% de desconto</span>
+          </li>
+          <li class="agend-beneficio">
+            <span class="agend-beneficio-icon" aria-hidden="true"><i class="fas fa-check"></i></span>
+            <span>Crianças até 5 anos não pagam</span>
+          </li>
+        </ul>
+
+        <div class="agend-horarios" aria-label="Horários disponíveis">
+          <h3 class="agend-horarios-title">
+            <i class="fas fa-clock" aria-hidden="true"></i>
+            Horários de visita
+          </h3>
+          <div class="agend-horarios-grid">
+            <div class="agend-horario-item">
+              <span>Ter – Sex</span>
+              <strong>10h · 13h · 15h</strong>
+            </div>
+            <div class="agend-horario-item">
+              <span>Sábado</span>
+              <strong>10h · 12h · 14h · 16h</strong>
+            </div>
+            <div class="agend-horario-item">
+              <span>Domingo</span>
+              <strong>10h · 12h · 14h</strong>
+            </div>
+            <div class="agend-horario-item agend-horario-fechado">
+              <span>Segunda-feira</span>
+              <strong>Fechado</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna direita: formulário -->
+      <div class="agend-form-col">
+        <div class="agend-form-card" id="agend-form-card">
+
+          <!-- Etapas -->
+          <div class="agend-steps" aria-label="Etapas do formulário">
+            <div class="agend-step active" data-step="1" aria-current="step">
+              <span class="agend-step-num">1</span>
+              <span class="agend-step-label">Seus dados</span>
+            </div>
+            <div class="agend-step-line" aria-hidden="true"></div>
+            <div class="agend-step" data-step="2">
+              <span class="agend-step-num">2</span>
+              <span class="agend-step-label">Visita</span>
+            </div>
+            <div class="agend-step-line" aria-hidden="true"></div>
+            <div class="agend-step" data-step="3">
+              <span class="agend-step-num">3</span>
+              <span class="agend-step-label">Contato</span>
+            </div>
+          </div>
+
+          <!-- ===== ETAPA 1: Dados pessoais ===== -->
+          <div class="agend-passo" id="agend-passo-1" data-passo="1">
+            <h3 class="agend-passo-title">Seus dados</h3>
+            <p class="agend-passo-desc">Como devemos te chamar?</p>
+
+            <div class="agend-campo-grupo">
+              <div class="agend-campo">
+                <label for="agend-nome" class="agend-label">
+                  Nome e sobrenome <span class="agend-obrigatorio" aria-label="obrigatório">*</span>
+                </label>
+                <div class="agend-input-wrap">
+                  <i class="fas fa-user agend-input-icon" aria-hidden="true"></i>
+                  <input
+                    type="text"
+                    id="agend-nome"
+                    name="nome"
+                    class="agend-input"
+                    placeholder="Ex: João Silva"
+                    autocomplete="name"
+                    maxlength="80"
+                    aria-required="true"
+                    aria-describedby="agend-nome-erro">
+                </div>
+                <span class="agend-erro" id="agend-nome-erro" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="agend-campo">
+                <label for="agend-email" class="agend-label">
+                  E-mail <span class="agend-obrigatorio" aria-label="obrigatório">*</span>
+                </label>
+                <div class="agend-input-wrap">
+                  <i class="fas fa-envelope agend-input-icon" aria-hidden="true"></i>
+                  <input
+                    type="email"
+                    id="agend-email"
+                    name="email"
+                    class="agend-input"
+                    placeholder="seuemail@exemplo.com"
+                    autocomplete="email"
+                    aria-required="true"
+                    aria-describedby="agend-email-erro">
+                </div>
+                <span class="agend-erro" id="agend-email-erro" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="agend-campo">
+                <label for="agend-telefone" class="agend-label">Telefone / WhatsApp</label>
+                <div class="agend-input-wrap">
+                  <i class="fas fa-phone agend-input-icon" aria-hidden="true"></i>
+                  <input
+                    type="tel"
+                    id="agend-telefone"
+                    name="telefone"
+                    class="agend-input"
+                    placeholder="(11) 99999-9999"
+                    autocomplete="tel"
+                    maxlength="15"
+                    aria-describedby="agend-tel-erro">
+                </div>
+                <span class="agend-erro" id="agend-tel-erro" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Como prefere o contato — Radio Button -->
+            <fieldset class="agend-fieldset">
+              <legend class="agend-label">Como prefere receber a confirmação?</legend>
+              <div class="agend-radio-grupo">
+                <label class="agend-radio-label">
+                  <input type="radio" name="contato-pref" value="email" class="agend-radio" checked>
+                  <span class="agend-radio-custom" aria-hidden="true"></span>
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  E-mail
+                </label>
+                <label class="agend-radio-label">
+                  <input type="radio" name="contato-pref" value="telefone" class="agend-radio">
+                  <span class="agend-radio-custom" aria-hidden="true"></span>
+                  <i class="fas fa-phone" aria-hidden="true"></i>
+                  Telefone
+                </label>
+                <label class="agend-radio-label">
+                  <input type="radio" name="contato-pref" value="whatsapp" class="agend-radio">
+                  <span class="agend-radio-custom" aria-hidden="true"></span>
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                  WhatsApp
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="agend-nav">
+              <span></span>
+              <button type="button" class="agend-btn-next" data-passo-alvo="2">
+                Próximo
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- ===== ETAPA 2: Dados da visita ===== -->
+          <div class="agend-passo agend-passo--hidden" id="agend-passo-2" data-passo="2" aria-hidden="true">
+            <h3 class="agend-passo-title">Sua visita</h3>
+            <p class="agend-passo-desc">Quando e quantos virão?</p>
+
+            <div class="agend-campo-grupo">
+              <div class="agend-campo">
+                <label for="agend-data" class="agend-label">
+                  Data da visita <span class="agend-obrigatorio" aria-label="obrigatório">*</span>
+                </label>
+                <div class="agend-input-wrap">
+                  <i class="fas fa-calendar agend-input-icon" aria-hidden="true"></i>
+                  <input
+                    type="date"
+                    id="agend-data"
+                    name="data"
+                    class="agend-input"
+                    aria-required="true"
+                    aria-describedby="agend-data-erro">
+                </div>
+                <span class="agend-erro" id="agend-data-erro" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="agend-campo">
+                <label for="agend-horario" class="agend-label">
+                  Horário preferido <span class="agend-obrigatorio" aria-label="obrigatório">*</span>
+                </label>
+                <div class="agend-input-wrap agend-input-wrap--select">
+                  <i class="fas fa-clock agend-input-icon" aria-hidden="true"></i>
+                  <select id="agend-horario" name="horario" class="agend-input agend-select" aria-required="true" aria-describedby="agend-horario-erro">
+                    <option value="">Selecione</option>
+                    <option value="10:00">10:00h</option>
+                    <option value="12:00">12:00h</option>
+                    <option value="13:00">13:00h</option>
+                    <option value="14:00">14:00h</option>
+                    <option value="15:00">15:00h</option>
+                    <option value="16:00">16:00h</option>
+                  </select>
+                  <i class="fas fa-chevron-down agend-select-arrow" aria-hidden="true"></i>
+                </div>
+                <span class="agend-erro" id="agend-horario-erro" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="agend-campo">
+                <label for="agend-pessoas" class="agend-label">
+                  Número de pessoas <span class="agend-obrigatorio" aria-label="obrigatório">*</span>
+                </label>
+                <div class="agend-input-wrap">
+                  <i class="fas fa-users agend-input-icon" aria-hidden="true"></i>
+                  <input
+                    type="number"
+                    id="agend-pessoas"
+                    name="pessoas"
+                    class="agend-input"
+                    placeholder="Ex: 4"
+                    min="1"
+                    max="50"
+                    aria-required="true"
+                    aria-describedby="agend-pessoas-erro">
+                </div>
+                <span class="agend-erro" id="agend-pessoas-erro" role="alert" aria-live="polite"></span>
+                <span class="agend-hint" id="agend-desconto-hint" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <!-- Motivo da visita — Combo Box -->
+            <div class="agend-campo">
+              <label for="agend-motivo" class="agend-label">Qual o motivo da visita?</label>
+              <div class="agend-input-wrap agend-input-wrap--select">
+                <i class="fas fa-tag agend-input-icon" aria-hidden="true"></i>
+                <select id="agend-motivo" name="motivo" class="agend-input agend-select">
+                  <option value="">Selecione</option>
+                  <option value="lazer">Lazer / Passeio</option>
+                  <option value="aniversario">Aniversário</option>
+                  <option value="escola">Excursão escolar</option>
+                  <option value="empresa">Evento corporativo</option>
+                  <option value="turismo">Turismo</option>
+                  <option value="outro">Outro</option>
+                </select>
+                <i class="fas fa-chevron-down agend-select-arrow" aria-hidden="true"></i>
+              </div>
+            </div>
+
+            <!-- Mensagem — Textarea -->
+            <div class="agend-campo">
+              <label for="agend-mensagem" class="agend-label">Observações ou pedidos especiais</label>
+              <div class="agend-textarea-wrap">
+                <textarea
+                  id="agend-mensagem"
+                  name="mensagem"
+                  class="agend-textarea"
+                  placeholder="Ex: temos uma cadeirante no grupo, precisamos de acessibilidade..."
+                  rows="3"
+                  maxlength="400"
+                  aria-describedby="agend-mensagem-contador"></textarea>
+                <span class="agend-contador" id="agend-mensagem-contador" aria-live="polite">0/400</span>
+              </div>
+            </div>
+
+            <div class="agend-nav">
+              <button type="button" class="agend-btn-back" data-passo-alvo="1">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                Voltar
+              </button>
+              <button type="button" class="agend-btn-next" data-passo-alvo="3">
+                Próximo
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- ===== ETAPA 3: Revisão e confirmação ===== -->
+          <div class="agend-passo agend-passo--hidden" id="agend-passo-3" data-passo="3" aria-hidden="true">
+            <h3 class="agend-passo-title">Confirmar agendamento</h3>
+            <p class="agend-passo-desc">Revise seus dados antes de enviar.</p>
+
+            <!-- Resumo dinâmico preenchido via JS -->
+            <div class="agend-resumo" id="agend-resumo" aria-label="Resumo do agendamento">
+              <!-- preenchido via JS -->
+            </div>
+
+            <!-- Checkbox novidades -->
+            <label class="agend-check-label">
+              <input type="checkbox" id="agend-novidades" name="novidades" class="agend-check" checked>
+              <span class="agend-check-custom" aria-hidden="true"></span>
+              <span>Quero receber novidades e promoções do Corinthians por e-mail</span>
+            </label>
+
+            <!-- Checkbox termos (obrigatório) -->
+            <label class="agend-check-label">
+              <input type="checkbox" id="agend-termos" name="termos" class="agend-check" aria-required="true" aria-describedby="agend-termos-erro">
+              <span class="agend-check-custom" aria-hidden="true"></span>
+              <span>Li e concordo com os <a href="#" class="agend-link">termos de uso</a> e a <a href="#" class="agend-link">política de privacidade</a> <span class="agend-obrigatorio">*</span></span>
+            </label>
+            <span class="agend-erro" id="agend-termos-erro" role="alert" aria-live="polite"></span>
+
+            <div class="agend-nav">
+              <button type="button" class="agend-btn-back" data-passo-alvo="2">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                Voltar
+              </button>
+              <button type="button" class="agend-btn-submit" id="agend-btn-enviar">
+                <span class="agend-btn-submit-text">
+                  <i class="fas fa-ticket-alt" aria-hidden="true"></i>
+                  Confirmar agendamento
+                </span>
+                <span class="agend-btn-submit-loading" aria-hidden="true">
+                  <i class="fas fa-spinner fa-spin"></i>
+                  Enviando...
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ===== SUCESSO ===== -->
+          <div class="agend-sucesso agend-passo--hidden" id="agend-sucesso" aria-live="polite">
+            <div class="agend-sucesso-icon" aria-hidden="true">
+              <i class="fas fa-check"></i>
+            </div>
+            <h3 class="agend-sucesso-title">Agendamento confirmado!</h3>
+            <p class="agend-sucesso-desc">
+              Em breve você receberá um e-mail de confirmação com todos os detalhes do seu tour.
+              Até lá, <strong>Vai Corinthians!</strong>
+            </p>
+            <div id="agend-sucesso-resumo" class="agend-sucesso-dados"></div>
+            <button type="button" class="agend-btn-novo" id="agend-btn-novo">
+              <i class="fas fa-plus" aria-hidden="true"></i>
+              Fazer novo agendamento
+            </button>
+          </div>
+
+        </div><!-- /agend-form-card -->
+      </div><!-- /agend-form-col -->
+
+    </div><!-- /agend-layout -->
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="arena-cta-section" aria-labelledby="titulo-cta-arena">
+  <div class="container">
+    <div class="arena-cta-inner">
+      <img src="https://hubfiel.com.br/wp-content/uploads/2025/02/logo-corinthians-180x180.png"
+           alt="Escudo do Corinthians" class="arena-cta-logo" aria-hidden="true">
+      <h2 class="arena-cta-title" id="titulo-cta-arena">
+        Venha viver<br>a experiência Fiel
+      </h2>
+      <p class="arena-cta-desc">
+        O tour pela Neo Química Arena é uma experiência única para qualquer apaixonado pelo Timão. Reserve o seu ingresso agora.
+      </p>
+      <div class="arena-cta-btns">
+        <a href="https://www.corinthians.com.br/arena" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          Agendar tour
+        </a>
+        <a href="noticias.html" class="btn-outline">
+          Últimas notícias
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section class="section-contato" id="contato" aria-labelledby="titulo-contato-arena">
+  <div class="container">
+    <div class="contato-inner">
+      <p class="section-label" style="justify-content:center;margin-bottom:0.5rem;">
+        <span style="width:24px;height:2px;background:var(--vermelho);display:inline-block;margin-right:0.5rem;"></span>
+        Redes Sociais
+      </p>
+      <h2 class="contato-title" id="titulo-contato-arena">Fale Conosco</h2>
+      <p class="contato-desc">Siga o Timão e fique por dentro de tudo.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/corinthians/?locale=pt_BR" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/corinthians/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/corinthians" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.youtube.com/corinthians" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="footer-logo" aria-label="Início">
+        <img src="https://hubfiel.com.br/wp-content/uploads/2025/02/logo-corinthians-180x180.png" alt="Escudo do Corinthians">
+      </a>
+      <p class="footer-copy">&copy; 2026 Sport Club Corinthians Paulista. Todos os direitos reservados.</p>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="index.html">Home</a>
+        <a href="elenco.html">Elenco</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="arena.html">Arena</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="back-to-top" aria-label="Voltar ao topo">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</a>
+
+<script src="script.js"></script>
+<script src="arena.js"></script>
+</body>
+</html>
